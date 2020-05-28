@@ -43,24 +43,46 @@ When registration complete, user is directed back to originating page.
     Browser is directed back to originating page with
     website session cookie linked to local account.
 
-Option to login with username and password:
+Option to login with email address and password:
 
-    [username]
-    [passowrd]
+    [email address]
+    [password]
     [Login]
 
-    Check for local account linked to username and encrypted password.
+    Check for local account linked to email address and encrypted password.
 
-Local account matching username and password found; login complete and user is directed back to originating page.
+Local account matching email address and password found; login complete and user is directed back to originating page.
 
     Browser is directed back to originating page with
     website session cookie linked to local account.
 
-Option to register with username and password:
+No matching account; user returned back to the [login] page.
 
-    [username]
-    [passowrd]
+    Browser is directed back to login page.
+
+Option to register with email address and password:
+
+    [email address]
+    [password]
     [Register]
+
+    Check for local account linked to email address.
+    Matching account found; browser directed back to registration page with warning message.
+
+    No matching account found; new account created and verification email sent.
+    Email sent with one time token in the verification URL.
+    Browser directed to completion page with message saying verification email has been sent.
+
+
+
+
+### [Account] page
+
+User account details ...
+
+### [Files] page
+
+File browser view of users space.
 
 
 
