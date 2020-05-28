@@ -1,6 +1,8 @@
 Looking at the system from a user's perspective.
 
 # Project website
+### Information pages
+
 * Information about the  project
 * Information about the Gaia data releases
   * Gaia DR2 content and schema
@@ -9,27 +11,62 @@ Looking at the system from a user's perspective.
 
 
 ### [Register/Login] button
-If not logged in then a [Register/Login] button is diplayed on all pages.
+If not logged in then a [Register/Login] button is displayed on all pages.
 
-If the user clicks the [Register/Login] button they are directed to the [Login] page
+If the user clicks the [Register/Login] button they are directed to the [Login] page.
+
+    System remembers this as the originating page.
 
 ### [Login] page
-Option to login via selected OAuth providers.
-* [GitHub]
-* [Google]
-* [...]
+Option to login via selected OAuth providers:
 
-User select OAuth login and runs through the OAuth process
+    [GitHub]
+    [Google]
+    [...]
 
-    OAuth process results in OAuth identifier
-    Select local account linked to OAuth identifier
+User selects OAuth login and runs through the OAuth process.
 
-Known OAuth identifier matches local account, user is 
+    OAuth process results in OAuth identifier.
+    Check for local account linked to OAuth identifier.
 
-    Single-use time-limited token generated
-    30x redirect to Zeppelin intercept-page with token in the URL
+Local account matching OAuth identifier found; login complete and user is directed back to originating page.
+
+    Browser is directed back to originating page with
+    website session cookie linked to local account.
+
+Unknown OAuth identifier; the user is directed to an intermediate page that asks for additional info.
+
+    Create local account linked to OAuth identifier.
+
+When registration complete, user is directed back to originating page.
+
+    Browser is directed back to originating page with
+    website session cookie linked to local account.
+
+Option to login with username and password:
+
+    [username]
+    [passowrd]
+    [Login]
+
+    Check for local account linked to username and encrypted password.
+
+Local account matching username and password found; login complete and user is directed back to originating page.
+
+    Browser is directed back to originating page with
+    website session cookie linked to local account.
+
+Option to register with username and password:
+
+    [username]
+    [passowrd]
+    [Register]
 
 
-Unknown OAuth identifier
-    Intermediate pages ask for additional info
+
+
+
+### [Zeppelin] button
+All pages have a [Zeppelin] button that links to the Zeppelin site.
+
 
