@@ -1,2 +1,2 @@
-Welcome to the aglais wiki!
+Welcome to the wiki for my fork of the project.
 
