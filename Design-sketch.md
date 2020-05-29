@@ -1,6 +1,6 @@
 Looking at the system from a user's perspective.
 
-# Project website
+## Main website
 ### Information pages
 
 * Information about the  project
@@ -84,11 +84,15 @@ User account details ...
 
 File browser view of users space.
 
-
-
-
-
 ### [Zeppelin] button
 All pages have a [Zeppelin] button that links to the Zeppelin site.
+(this feels a bit lame, needs a better integration)
 
+## Zeppelin login
+* The Zeppelin username password login is not used.
+* If user is not logged in, all the Zeppelin pages redirect to main website login page.
+* Same model as IRIS login to OpenStack Horizon GUI.
+* Zeppelin landing URL extracts login token and converts it to user login.
+* 301 redirect to Zeppelin with session cookies set.
+* Continue with Zeppelin with user logged in.
 
