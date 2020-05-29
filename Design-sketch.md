@@ -1,4 +1,3 @@
-Looking at the system from a user's perspective.
 
 ## Main website
 ### Information pages
